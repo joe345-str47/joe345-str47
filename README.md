@@ -22,3 +22,7 @@ Five games. One community. Explore the studio library, buy individual games, or 
 [Visit the game library](https://mad-purple-hat-members.netlify.app/#arcade) · [Studio on itch.io](https://madpurplehatgames.itch.io/) · [Catfish Heads blog](https://www.catfishheads.site/)
 
 Thanks for supporting independent game development!
+
+
+## Player newsletter
+[Sign up for free Mad Purple Hat Games updates](https://43ht69.share-na2.hsforms.com/2ehjEx1uJSlSqmnk-RRZfKQ) — game news, development updates and community announcements.
